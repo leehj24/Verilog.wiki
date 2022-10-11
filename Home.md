@@ -2,6 +2,7 @@
 > verilog로 하드웨어 설계를 해보기
 ### 1주차
 > <halfadder-다이어그램>
+
 ![halfadder](https://user-images.githubusercontent.com/70992615/195103245-a4fface2-6cf8-4713-9927-2232685cb8a0.png)
 
 - a와 b가 0일때 반 가산기의 동작을 보면 sum과 cout이 0이 된다. 다음 a=0, b=1일때 sum값은 1이되고 cout즉, 캐리값은 0이 된다. a=1, b=1일 때는 sum=0, cout=10이 되고, a=1, b=0일때 sum=1, cout=0이 되는것을 확인할 수 있다.
