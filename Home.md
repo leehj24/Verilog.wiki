@@ -8,14 +8,12 @@
 - a와 b가 0일때 반 가산기의 동작을 보면 sum과 cout이 0이 된다. 다음 a=0, b=1일때 sum값은 1이되고 cout즉, 캐리값은 0이 된다. a=1, b=1일 때는 sum=0, cout=10이 되고, a=1, b=0일때 sum=1, cout=0이 되는것을 확인할 수 있다.
 
 > <halfadder-반가산기 결과>
-
 ![halfadder_result](https://user-images.githubusercontent.com/70992615/195102997-ba42c61c-8c0e-417f-8004-6b9229f5407d.png)
 
 - 20ns전까지는 아무 입력이 없기 때문에 0에서는 x로 출력이 됩니다. 20ns에서 a와 b가 각각 0이라면 cout과 sum이 0이 되는것을 확인할 수 있고 40ns에서 a=0, b=1일때 cout=0, sum=1이 되는것을 확인할 수 있다. 이후 60ns에서 a와 b둘다 1이라면 cout=1, sum=0이 되는것을 확인할 수 있고 80ns에서 a=1, b=0이라면 cout=0, 
 sum=1이 되는것을 확인할 수 있습니다.
 
 > <halfadder-전가산기 다이어그램>
-
 ![fulladder](https://user-images.githubusercontent.com/70992615/195103964-4f60afa5-eb4b-470b-b212-25b0e32b2a11.png)
 
 > <halfadder-전가산기 결과>
@@ -41,10 +39,11 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 - 파형 편집기를 사용하여 값을 입력하고 결과를 확인했을때, select가 200ns까지 0 즉 false일때, data0이 선택되어 y에 100ns까지는 7이, 200ns까지는 6이 출력되는 모습을 보인다. 이후 select가 400ns까지 1 즉 true일때, data1이 선택되어 y에 300ns까지는 2가, 400ns까지는 3이 출력되는 모습을 볼 수 있습니다.
 
 > <2×1 멀티플렉서>
-(1)에서 설계한 멀티플렉서를 parameter를 사용하여 멀티플렉서의 데이터 비트 수를 지정하여 다른 비트 수에 대해서 재사용될 수 있도록 수정
+- (1)에서 설계한 멀티플렉서를 parameter를 사용하여 멀티플렉서의 데이터 비트 수를 지정하여 다른 비트 수에 대해서 재사용될 수 있도록 수정
 
 ![mux2_4_ 수정](https://user-images.githubusercontent.com/70992615/195106356-d34874d3-099d-4d01-af52-012fa5dbfecc.png)
 
-- select가 80ns까지 0일때 y1에는 data0_1이 선택되고, y2에는 data0_2가 선택됩니다. 80ns이후 select가 1이 될 
-때, y1에는 data1_1이, y2에는 data1_2가 선택되는 동작을 볼 수 있습니다
+- select가 80ns까지 0일때 y1에는 data0_1이 선택되고, y2에는 data0_2가 선택됩니다. 80ns이후 select가 1이 될 때, y1에는 data1_1이, y2에는 data1_2가 선택되는 동작을 볼 수 있습니다
 
+> <비교기>
+![비교기](https://user-images.githubusercontent.com/70992615/195106704-247378b8-e835-4d74-97d6-e984e729df8f.png)
