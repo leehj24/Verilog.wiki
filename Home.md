@@ -21,4 +21,15 @@ sum=1이 되는것을 확인할 수 있습니다.
 > <halfadder-전가산기 결과>
 
 $monitor을 사용하여 Report에서 출력된 값을 비교하였을때 cin, a, b, cout, sum의 순서로 출력되는데, 동일한 값이 나오는 것을 확인할 수 있습니다. 전가산기 동작을 보기 위해 60ns와 120ns를 예로 들어 설명하자면, 60ns에서 cin = 0, a = 1, b = 1일 때 carry = 1, sum = 0이 되는것을 확인할 수 있습니다. 120ns를 확인해보면 cin = 1, a = 1, b = 1일 때 carry = 1, sum = 1이 되는것을 확인할 수 있습니다.
+
 ![fulladder_result](https://user-images.githubusercontent.com/70992615/195104284-bd8ba56c-a92d-4a85-add8-fe2b650bc1d6.png)
+
+> <halfadder- 지연시간을 반영한 가산기 설계>
+
+![delay](https://user-images.githubusercontent.com/70992615/195104673-45730a68-0b25-4f09-8783-189758420555.png)
+
+1번의 결과와 비교를 했을때, xor게이트에는 3초를, and게이트에는 2초의 지연시간을 부과하여 다이어그램을 보더
+라도 sum과 cout의 파형이 동일하지 않고 차이가 나는것을 확인할 수 있습니다. Report에서도 1번의 결과와 다르
+게 20ns상에서는 입력이 없기 때문에 cout, sum 둘다 x로 표시가 되게 됩니다. 이후 22ns, 23ns~~ 의 cout과 
+sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
+
