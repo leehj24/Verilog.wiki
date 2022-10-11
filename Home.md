@@ -5,15 +5,19 @@
 
 ![halfadder](https://user-images.githubusercontent.com/70992615/195103245-a4fface2-6cf8-4713-9927-2232685cb8a0.png)
 
-- a와 b가 0일때 반 가산기의 동작을 보면 sum과 cout이 0이 된다. 다음 a=0, b=1일때 sum값은 1이되고 cout즉, 캐리값은 0이 된다. a=1, b=1일 때는 sum=0, cout=10이 되고, a=1, b=0일때 sum=1, cout=0이 되는것을 확인할 수 있다.
+- halfadder.v, halfadder_tb.v를 실행시키면 위와 같은 결과가 나온다. a와 b가 0일때 반 가산기의 동작을 보면 sum과 cout이 0이 된다. 다음 a=0, b=1일때 sum값은 1이되고 cout즉, 캐리값은 0이 된다. a=1, b=1일 때는 sum=0, cout=10이 되고, a=1, b=0일때 sum=1, cout=0이 되는것을 확인할 수 있다.
 
 > <halfadder-반가산기 결과>
+
 ![halfadder_result](https://user-images.githubusercontent.com/70992615/195102997-ba42c61c-8c0e-417f-8004-6b9229f5407d.png)
 
 - 20ns전까지는 아무 입력이 없기 때문에 0에서는 x로 출력이 됩니다. 20ns에서 a와 b가 각각 0이라면 cout과 sum이 0이 되는것을 확인할 수 있고 40ns에서 a=0, b=1일때 cout=0, sum=1이 되는것을 확인할 수 있다. 이후 60ns에서 a와 b둘다 1이라면 cout=1, sum=0이 되는것을 확인할 수 있고 80ns에서 a=1, b=0이라면 cout=0, 
 sum=1이 되는것을 확인할 수 있습니다.
 
 > <halfadder-전가산기 다이어그램>
+
+- fulladder.v, fulladder_tb.v파일을 실행시키면 위의 결과처럼 나온다
+
 ![fulladder](https://user-images.githubusercontent.com/70992615/195103964-4f60afa5-eb4b-470b-b212-25b0e32b2a11.png)
 
 > <halfadder-전가산기 결과>
@@ -43,7 +47,16 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 ![mux2_4_ 수정](https://user-images.githubusercontent.com/70992615/195106356-d34874d3-099d-4d01-af52-012fa5dbfecc.png)
 
-- select가 80ns까지 0일때 y1에는 data0_1이 선택되고, y2에는 data0_2가 선택됩니다. 80ns이후 select가 1이 될 때, y1에는 data1_1이, y2에는 data1_2가 선택되는 동작을 볼 수 있습니다
+- 수정된 mux2_4.v, mux2_4_tb.v을 실행시키면 위와 같은 결과가 나온다. select가 80ns까지 0일때 y1에는 data0_1이 선택되고, y2에는 data0_2가 선택됩니다. 80ns이후 select가 1이 될 때, y1에는 data1_1이, y2에는 data1_2가 선택되는 동작을 볼 수 있습니다
 
 > <비교기>
+
 ![비교기](https://user-images.githubusercontent.com/70992615/195106704-247378b8-e835-4d74-97d6-e984e729df8f.png)
+
+- comparator2.v, combine.v, comparator1.v를 전부 실행시켜 보면 위와 같은 결과가 나온다. a = 0, b = 0 or a = 1, b = 1일때, gt = 0, lt = 0 eq = 1이 되어 동일하다는 결과가 나오게 됩니다. a = 1, b = 0일때 a가 더 크기 때문에 gt = 1, lt = 0, eq = 0이 되며 a = 0, b = 1일때는 eq 빼고 동일한 결과가 나옵니다.
+
+> <cmp>
+
+![cmp](https://user-images.githubusercontent.com/70992615/195108215-1b243263-0adb-40d7-b64b-e01bc49cfa46.png)
+
+- A = 0, B = 0 or A = 1, B = 1일때 eq = 1이 되어 둘이 같다는 결과를 나타냅니다. A = 1, B = 0일때 A가 더 크기 때문에 gt = 1, lt = 0이 되며 A = 0, B = 1일때 A가 더 작기 때문에 lt = 1, gt = 0이 되게 됩니다. 위의 2.3의 결과와 같습니다.
