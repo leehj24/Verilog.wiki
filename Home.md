@@ -33,3 +33,18 @@ sum=1이 되는것을 확인할 수 있습니다.
 게 20ns상에서는 입력이 없기 때문에 cout, sum 둘다 x로 표시가 되게 됩니다. 이후 22ns, 23ns~~ 의 cout과 
 sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
+### 2주차
+> <2×1 멀티플렉서>
+
+![mux2_4 v](https://user-images.githubusercontent.com/70992615/195106247-7451ec88-29b9-47ac-9277-8be93ff5b2d1.png)
+
+- 파형 편집기를 사용하여 값을 입력하고 결과를 확인했을때, select가 200ns까지 0 즉 false일때, data0이 선택되어 y에 100ns까지는 7이, 200ns까지는 6이 출력되는 모습을 보인다. 이후 select가 400ns까지 1 즉 true일때, data1이 선택되어 y에 300ns까지는 2가, 400ns까지는 3이 출력되는 모습을 볼 수 있습니다.
+
+> <2×1 멀티플렉서>
+(1)에서 설계한 멀티플렉서를 parameter를 사용하여 멀티플렉서의 데이터 비트 수를 지정하여 다른 비트 수에 대해서 재사용될 수 있도록 수정
+
+![mux2_4_ 수정](https://user-images.githubusercontent.com/70992615/195106356-d34874d3-099d-4d01-af52-012fa5dbfecc.png)
+
+- select가 80ns까지 0일때 y1에는 data0_1이 선택되고, y2에는 data0_2가 선택됩니다. 80ns이후 select가 1이 될 
+때, y1에는 data1_1이, y2에는 data1_2가 선택되는 동작을 볼 수 있습니다
+
