@@ -13,3 +13,12 @@
 
 - 20ns전까지는 아무 입력이 없기 때문에 0에서는 x로 출력이 됩니다. 20ns에서 a와 b가 각각 0이라면 cout과 sum이 0이 되는것을 확인할 수 있고 40ns에서 a=0, b=1일때 cout=0, sum=1이 되는것을 확인할 수 있다. 이후 60ns에서 a와 b둘다 1이라면 cout=1, sum=0이 되는것을 확인할 수 있고 80ns에서 a=1, b=0이라면 cout=0, 
 sum=1이 되는것을 확인할 수 있습니다.
+
+> <halfadder-전가산기 다이어그램>
+
+![fulladder](https://user-images.githubusercontent.com/70992615/195103964-4f60afa5-eb4b-470b-b212-25b0e32b2a11.png)
+
+> <halfadder-전가산기 결과>
+
+$monitor을 사용하여 Report에서 출력된 값을 비교하였을때 cin, a, b, cout, sum의 순서로 출력되는데, 동일한 값이 나오는 것을 확인할 수 있습니다. 전가산기 동작을 보기 위해 60ns와 120ns를 예로 들어 설명하자면, 60ns에서 cin = 0, a = 1, b = 1일 때 carry = 1, sum = 0이 되는것을 확인할 수 있습니다. 120ns를 확인해보면 cin = 1, a = 1, b = 1일 때 carry = 1, sum = 1이 되는것을 확인할 수 있습니다.
+![fulladder_result](https://user-images.githubusercontent.com/70992615/195104284-bd8ba56c-a92d-4a85-add8-fe2b650bc1d6.png)
