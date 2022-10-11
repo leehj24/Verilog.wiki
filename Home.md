@@ -55,7 +55,7 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 - comparator2.v, combine.v, comparator1.v를 전부 실행시켜 보면 위와 같은 결과가 나온다. a = 0, b = 0 or a = 1, b = 1일때, gt = 0, lt = 0 eq = 1이 되어 동일하다는 결과가 나오게 됩니다. a = 1, b = 0일때 a가 더 크기 때문에 gt = 1, lt = 0, eq = 0이 되며 a = 0, b = 1일때는 eq 빼고 동일한 결과가 나옵니다.
 
-> <CMP>
+> <고급 연산자를 사용한 비교기 설계_CMP>
 
 ![cmp](https://user-images.githubusercontent.com/70992615/195108215-1b243263-0adb-40d7-b64b-e01bc49cfa46.png)
 
