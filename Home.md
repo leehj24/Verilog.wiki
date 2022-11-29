@@ -115,9 +115,9 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 > <7-segment LED 디코더 구현>
 
-![KakaoTalk_20221108_223707333_04]{: .align-right}{: width="30px", height="100px"}
-![KakaoTalk_20221108_223707333_05](https://user-images.githubusercontent.com/70992615/204462688-c333004c-d6c6-4579-b7f7-0a4b62345ce9.jpg){: .align-center}
-![KakaoTalk_20221108_223707333_06](https://user-images.githubusercontent.com/70992615/204462691-72cd78f3-b0f5-4142-9d7a-fdc1d786dcd1.jpg){: .align-left}
+![KakaoTalk_20221108_223707333](https://user-images.githubusercontent.com/70992615/204464527-6791014e-4065-4e9e-9b91-4d75b12de0ba.jpg)
+![KakaoTalk_20221108_223707333_05](https://user-images.githubusercontent.com/70992615/204462688-c333004c-d6c6-4579-b7f7-0a4b62345ce9.jpg)
+![KakaoTalk_20221108_223707333_06](https://user-images.githubusercontent.com/70992615/204462691-72cd78f3-b0f5-4142-9d7a-fdc1d786dcd1.jpg)
 ![KakaoTalk_20221108_223707333_07](https://user-images.githubusercontent.com/70992615/204462693-5f42ce3b-1e56-4a50-a579-7f0c4b99e43b.jpg)
 ![KakaoTalk_20221108_223707333_08](https://user-images.githubusercontent.com/70992615/204462695-d3fc4ffa-d7f9-4795-9e38-dca283219882.jpg)
 ![KakaoTalk_20221108_223707333_09](https://user-images.githubusercontent.com/70992615/204462696-0127f9f6-479c-4eee-8b01-0e71e07c111d.jpg)
