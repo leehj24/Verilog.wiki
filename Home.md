@@ -94,11 +94,11 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 ### 4 주차
 
-> <encoder4X2 if>
+> <encoder 2X4>
 
 ![encoder 2X4](https://user-images.githubusercontent.com/70992615/204461717-8919bbed-05af-4451-978b-30b8c8f0d038.png)
 
-> <encoder4X2 case>
+> <encoder 2X4_case>
 
 ![encoder 2X4_case](https://user-images.githubusercontent.com/70992615/204461772-d101773e-c089-417b-a590-8973c03f7ba2.png)
 - case문은 값을 비교할 때에 0, 1, x, z를 정확하게 비교하고 casex문은 x와 z를 don't care로 처리하며 0, 1은 정확하게 비교한다.
