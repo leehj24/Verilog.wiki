@@ -92,7 +92,7 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 ![shift4](https://user-images.githubusercontent.com/70992615/204461292-0b25cbdb-ffc5-4c76-b2a5-f155ffd1482f.png)
 - 결합연산자는 중괄호 {}를 사용하여 ABCDE를 넣어 DCBA와 EDCB를 하나로 결합하여 shift 연산자를 설계할 수 있다. 결합연산자를 사용하는 이유는 작은 bit를 사용하여 연산을 하지만, 큰 bit를 사용할 때 연산할 때 많은 작업을 해야하므로 중복연산자를 사용하여 반복되는 데이터를 채워줘 좀더 쉽게 연산을 할 수가 있다
 
-### 4 주차
+### 4주차
 
 > <encoder 2X4>
 
@@ -111,7 +111,7 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 ![majority](https://user-images.githubusercontent.com/70992615/204462057-accdd0fd-85b3-4144-8a23-b9bed3b7fdb5.png)
 
-### 5 주차
+### 5주차
 
 > <7-segment LED 디코더 구현>
 
