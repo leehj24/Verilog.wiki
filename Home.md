@@ -129,21 +129,9 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 ![counter4](https://user-images.githubusercontent.com/70992615/204463352-3c8f7e32-a63f-4476-817e-b8b8c1c4ea00.png)
 - 결과
+![0 1](https://user-images.githubusercontent.com/70992615/204509755-f274d4bd-eff3-458a-80c4-631e4102fd35.png)
+![0 2](https://user-images.githubusercontent.com/70992615/204509761-610838a8-d269-44e8-958b-7f9dec3b2a0a.png)
 
-![KakaoTalk_20221108_223849730](https://user-images.githubusercontent.com/70992615/204463509-0e433ca1-7c79-4162-8ef3-f3cb459f57f5.jpg)
-![KakaoTalk_20221108_223849730_01](https://user-images.githubusercontent.com/70992615/204463512-0b646436-4e08-45f6-b788-0812ad8cf9b2.jpg)
-![KakaoTalk_20221108_223849730_02](https://user-images.githubusercontent.com/70992615/204463516-228d5217-be55-44bd-8f47-55e552505d79.jpg)
-![KakaoTalk_20221108_223849730_03](https://user-images.githubusercontent.com/70992615/204463521-6a68b554-099f-49d1-a3ae-bf36a08f353f.jpg)
-![KakaoTalk_20221108_223849730_04](https://user-images.githubusercontent.com/70992615/204463482-30bc71f0-fa0c-401e-a6b6-9c67e5cad0e9.jpg)
-![KakaoTalk_20221108_223849730_05](https://user-images.githubusercontent.com/70992615/204463485-2c53c3d8-2785-45cb-91e7-afa805d241e4.jpg)
-![KakaoTalk_20221108_223849730_06](https://user-images.githubusercontent.com/70992615/204463487-ef0594d3-c947-4485-a287-8cab5fc76229.jpg)
-![KakaoTalk_20221108_223849730_07](https://user-images.githubusercontent.com/70992615/204463492-f74d88a9-981d-439d-a0d5-12761b8c4d3b.jpg)
-![KakaoTalk_20221108_223849730_08](https://user-images.githubusercontent.com/70992615/204463493-6e5ce165-64bb-4756-ab5a-962eb89ccc96.jpg)
-![KakaoTalk_20221108_223849730_09](https://user-images.githubusercontent.com/70992615/204463494-4eb14b37-6bf8-40a3-82bd-85ce0d041404.jpg)
-![KakaoTalk_20221108_223849730_10](https://user-images.githubusercontent.com/70992615/204463497-161dcf80-f4e0-457e-88c6-835d2de8ec6d.jpg)
-![KakaoTalk_20221108_223849730_11](https://user-images.githubusercontent.com/70992615/204463500-9a7fbcb1-b53b-4afa-8195-492fc57baae1.jpg)
-![KakaoTalk_20221108_223849730_12](https://user-images.githubusercontent.com/70992615/204463503-4b789b03-1049-42d1-8684-afe49a227f90.jpg)
-![KakaoTalk_20221108_223849730_13](https://user-images.githubusercontent.com/70992615/204463505-9d9bf6cd-ed0e-458f-99ec-484a48c3fe7d.jpg)
 
 > <4연속 1입력 검출회로>
 ![KakaoTalk_20221108_223944842_02](https://user-images.githubusercontent.com/70992615/204463803-b058d73e-fd07-4b19-8279-2f785082a98b.jpg)
