@@ -146,13 +146,12 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 > <4비트 카운터 설계>
 
 ![counter4](https://user-images.githubusercontent.com/70992615/204463352-3c8f7e32-a63f-4476-817e-b8b8c1c4ea00.png)
+- 결과
+
 ![KakaoTalk_20221108_223849730](https://user-images.githubusercontent.com/70992615/204463509-0e433ca1-7c79-4162-8ef3-f3cb459f57f5.jpg)
 ![KakaoTalk_20221108_223849730_01](https://user-images.githubusercontent.com/70992615/204463512-0b646436-4e08-45f6-b788-0812ad8cf9b2.jpg)
 ![KakaoTalk_20221108_223849730_02](https://user-images.githubusercontent.com/70992615/204463516-228d5217-be55-44bd-8f47-55e552505d79.jpg)
 ![KakaoTalk_20221108_223849730_03](https://user-images.githubusercontent.com/70992615/204463521-6a68b554-099f-49d1-a3ae-bf36a08f353f.jpg)
-
-- 결과
-
 ![KakaoTalk_20221108_223849730_04](https://user-images.githubusercontent.com/70992615/204463482-30bc71f0-fa0c-401e-a6b6-9c67e5cad0e9.jpg)
 ![KakaoTalk_20221108_223849730_05](https://user-images.githubusercontent.com/70992615/204463485-2c53c3d8-2785-45cb-91e7-afa805d241e4.jpg)
 ![KakaoTalk_20221108_223849730_06](https://user-images.githubusercontent.com/70992615/204463487-ef0594d3-c947-4485-a287-8cab5fc76229.jpg)
