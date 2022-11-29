@@ -78,3 +78,16 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 ![diff_s](https://user-images.githubusercontent.com/70992615/204460605-55d5b04c-27ee-4b23-a172-d3f7456095c9.png)
 - 동기와 비동기의 차이는 다음과 같다. 동기에는 동시에 일어나기 위해 폴링엣지를 set과 reset에 하고 clik을 나이징엣지일때 하여 d플립플롭은 reset이 0일 때 q는 0이고 set이 0일 때 q는 1이다 그리고 둘다 1일 때 data가 q값이 된다. 하지만 비동기에는 clik에만 나이징 엣지로 하여 다음과 같은 결과를 나오게 하였다.
+
+> <shift4.v>
+
+-결과: blocking은 요청한 작업을 마칠 때까지 계속 대기한다. 즉시 return한다.그리고 return 값을 받아야 끝난다. Thread 관점으로 본다면, 요청한 작업을 마칠 때까지 계속 대기하며 return 값을 받을 때까지 한 Thread를 계속 사용/대기 한다. non-blocking요청한 작업을 즉시 마칠 수 없다면 즉시 return한다.즉시 리턴하지 않는다. Thread 관점으로 본다면, 하나의 Thread가 여러 개의 IO를 처리 가능하다.
+
+> <shift4_nb.v>
+
+![shift_nb](https://user-images.githubusercontent.com/70992615/204461138-1303e2d4-8f36-478b-8513-6d9f893b0925.png)
+
+> <shilft 결합연산자 사용 설계>
+
+![shift4](https://user-images.githubusercontent.com/70992615/204461292-0b25cbdb-ffc5-4c76-b2a5-f155ffd1482f.png)
+-결합연산자는 중괄호 {}를 사용하여 ABCDE를 넣어 DCBA와 EDCB를 하나로 결합하여 shift 연산자를 설계할 수 있다. 결합연산자를 사용하는 이유는 작은 bit를 사용하여 연산을 하지만, 큰 bit를 사용할 때 연산할 때 많은 작업을 해야하므로 중복연산자를 사용하여 반복되는 데이터를 채워줘 좀더 쉽게 연산을 할 수가 있다
