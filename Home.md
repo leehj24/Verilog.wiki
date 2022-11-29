@@ -177,7 +177,6 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 ![addsub2](https://user-images.githubusercontent.com/70992615/204464847-229bfb5e-b2b4-4017-8463-b8526e8e8101.png)
 
-
 > <counter25>
 
 ![4](https://user-images.githubusercontent.com/70992615/204465270-e2ecbfed-6bde-407a-a8a3-89d2bae5ac89.png)
