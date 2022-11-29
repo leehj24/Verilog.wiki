@@ -163,8 +163,27 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 ![KakaoTalk_20221108_223849730_12](https://user-images.githubusercontent.com/70992615/204463503-4b789b03-1049-42d1-8684-afe49a227f90.jpg)
 ![KakaoTalk_20221108_223849730_13](https://user-images.githubusercontent.com/70992615/204463505-9d9bf6cd-ed0e-458f-99ec-484a48c3fe7d.jpg)
 
-> < 4연속 1입력 검출회로>
+> <4연속 1입력 검출회로>
 ![KakaoTalk_20221108_223944842_02](https://user-images.githubusercontent.com/70992615/204463803-b058d73e-fd07-4b19-8279-2f785082a98b.jpg)
 ![KakaoTalk_20221108_223944842](https://user-images.githubusercontent.com/70992615/204463810-9fbca058-bf3c-484d-ac42-39b9a77e5f00.jpg)
 ![KakaoTalk_20221108_223944842_01](https://user-images.githubusercontent.com/70992615/204463813-a29d067d-9802-463f-a4cf-406f82b3bc8c.jpg)
+
+### 6주차 과제
+
+> <4비트 가감산기 설계 : 덧셈, 뺄셈 연산자를 사용한 구현>
+
+![addsub](https://user-images.githubusercontent.com/70992615/204464789-a5b292a3-8079-4e66-b25e-f816f71fe86e.png)
+
+> <4비트 가감산기 설계 : 덧셈, 뺄셈 연산자를 사용한 구현>
+
+![addsub2](https://user-images.githubusercontent.com/70992615/204464847-229bfb5e-b2b4-4017-8463-b8526e8e8101.png)
+
+
+> <counter25>
+
+![4](https://user-images.githubusercontent.com/70992615/204465270-e2ecbfed-6bde-407a-a8a3-89d2bae5ac89.png)
+![1](https://user-images.githubusercontent.com/70992615/204465277-b021e396-b137-45c6-8d68-2f40481f6742.png)
+![2](https://user-images.githubusercontent.com/70992615/204465281-6ab3e333-623e-4adc-99ec-dc3f87860edd.png)
+![3](https://user-images.githubusercontent.com/70992615/204465285-debc8712-2114-4a2f-9107-197ac3a032ae.png)
+
 
