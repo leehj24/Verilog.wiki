@@ -134,9 +134,8 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 
 > <4연속 1입력 검출회로>
-![KakaoTalk_20221108_223944842_02](https://user-images.githubusercontent.com/70992615/204463803-b058d73e-fd07-4b19-8279-2f785082a98b.jpg)
-![KakaoTalk_20221108_223944842](https://user-images.githubusercontent.com/70992615/204463810-9fbca058-bf3c-484d-ac42-39b9a77e5f00.jpg)
-![KakaoTalk_20221108_223944842_01](https://user-images.githubusercontent.com/70992615/204463813-a29d067d-9802-463f-a4cf-406f82b3bc8c.jpg)
+
+![KakaoTalk_20221108_223944842](https://user-images.githubusercontent.com/70992615/204510644-6edd498b-dc6b-4683-8452-7e550af81709.png)
 
 ### 6주차
 > <4비트 가감산기 설계 : 덧셈, 뺄셈 연산자를 사용한 구현>
