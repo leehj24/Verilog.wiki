@@ -63,13 +63,17 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 ### 3주차
 > <D래치 – dataflow model 설계>
+
 ![d_latch](https://user-images.githubusercontent.com/70992615/204460286-f41cac81-f639-432d-846d-175b85d2bfe5.png)
 
 > <D래치 – behavioral model 설계>
+
 ![d_latch_behavoir](https://user-images.githubusercontent.com/70992615/204460461-87ad731b-eabe-42cb-9ce7-4e74f7d64b44.jpg)
 
 > <동기 dff_a.v>
+
 ![diff_a](https://user-images.githubusercontent.com/70992615/204460593-7d8505de-8071-4892-9898-453d763c63f0.png)
 
 > <비동기 dff_a.v>
+
 ![diff_s](https://user-images.githubusercontent.com/70992615/204460605-55d5b04c-27ee-4b23-a172-d3f7456095c9.png)
