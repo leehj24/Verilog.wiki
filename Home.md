@@ -179,16 +179,24 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 양수×양수 [0010 × 0011]
 ![0010 × 0011](https://user-images.githubusercontent.com/70992615/204536862-9b16894c-877d-4682-9fa1-1cd4839af259.png)
 
+> <통합곱셈기 >
+- 동작
+unsigned [1011 × 1011]
+![unsigned  1011 × 1011](https://user-images.githubusercontent.com/70992615/204537671-cdbc7239-434a-4a19-aab9-cd1b69ef0313.png)
+
+signed [1011 × 1011}
+![signed  1011 × 1011}](https://user-images.githubusercontent.com/70992615/204537749-f0616f1e-5c22-49b8-bc56-c5d0d605c458.png)
+
+
 ### 8주차
 > <부호있는 나눗셈>
-
 - 시뮬레이션
 ![div](https://user-images.githubusercontent.com/70992615/204533587-5235f16e-2271-4ed0-b9f7-795bb95d245b.png)
 - 동작
 
 ![div_Re](https://user-images.githubusercontent.com/70992615/204533637-f18b846f-21a5-4fae-b72f-41db41b4b447.png)
 
-> <부호없 나눗셈>
+> <부호없는 나눗셈>
 
 - 시뮬레이션
 ![sdiv](https://user-images.githubusercontent.com/70992615/204533824-886dcaf4-e296-468e-9a3f-ccebe572a36f.png)
