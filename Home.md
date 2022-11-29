@@ -168,8 +168,7 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 ![KakaoTalk_20221108_223944842](https://user-images.githubusercontent.com/70992615/204463810-9fbca058-bf3c-484d-ac42-39b9a77e5f00.jpg)
 ![KakaoTalk_20221108_223944842_01](https://user-images.githubusercontent.com/70992615/204463813-a29d067d-9802-463f-a4cf-406f82b3bc8c.jpg)
 
-### 6주차 과제
-
+### 6주차
 > <4비트 가감산기 설계 : 덧셈, 뺄셈 연산자를 사용한 구현>
 
 ![addsub](https://user-images.githubusercontent.com/70992615/204464789-a5b292a3-8079-4e66-b25e-f816f71fe86e.png)
