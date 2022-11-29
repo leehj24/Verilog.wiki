@@ -121,20 +121,9 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 > <7-segment LED  16진수 1자리 수(0-9, A-F)를 표시>
 
-![KakaoTalk_20221108_223755220_08](https://user-images.githubusercontent.com/70992615/204462979-d670ce17-8eac-4704-bc53-b407930b07a2.jpg)
-![KakaoTalk_20221108_223755220_09](https://user-images.githubusercontent.com/70992615/204462980-17252f1f-2662-4e17-9f28-c3b381e3c288.jpg)
-![KakaoTalk_20221108_223755220_10](https://user-images.githubusercontent.com/70992615/204462984-b652c22b-66f6-464b-88f7-4ac699f08b0b.jpg)
-![KakaoTalk_20221108_223755220_11](https://user-images.githubusercontent.com/70992615/204462989-b4828d90-816c-4403-9946-118ef5c8a1b3.jpg)
-![KakaoTalk_20221108_223755220_12](https://user-images.githubusercontent.com/70992615/204462991-30363cc0-9ab3-43dc-b4d2-ac036c9428ea.jpg)
-![KakaoTalk_20221108_223755220](https://user-images.githubusercontent.com/70992615/204462993-656a9131-769b-4d9f-a324-21d8d621b6e9.jpg)
-![KakaoTalk_20221108_223755220_01](https://user-images.githubusercontent.com/70992615/204462997-c9e6090e-6cda-4869-969e-7fd65e2593a7.jpg)
-![KakaoTalk_20221108_223755220_02](https://user-images.githubusercontent.com/70992615/204462999-10269eb0-6ee6-45b7-be80-c8cda08c00f4.jpg)
-![KakaoTalk_20221108_223755220_03](https://user-images.githubusercontent.com/70992615/204463002-f46e75c1-bdc4-4bbc-bffc-2a0a4b9b820b.jpg)
-
-![KakaoTalk_20221108_223755220_04](https://user-images.githubusercontent.com/70992615/204462959-a9c78f55-c68e-4852-aab0-46cc2af25b4f.jpg)
-![KakaoTalk_20221108_223755220_05](https://user-images.githubusercontent.com/70992615/204462971-76d01409-cadb-4264-8f1f-5db3516765ab.jpg)
-![KakaoTalk_20221108_223755220_06](https://user-images.githubusercontent.com/70992615/204462973-178b866d-5237-4cdd-861a-cced73e86405.jpg)
-![KakaoTalk_20221108_223755220_07](https://user-images.githubusercontent.com/70992615/204462976-bf2a81b8-095d-497a-b4cb-f1d71141cbbc.jpg)
+![0 1](https://user-images.githubusercontent.com/70992615/204507245-920f993e-ef86-4290-92ed-54206c9ed724.png)
+![0 2](https://user-images.githubusercontent.com/70992615/204507250-a167d118-e7d6-41fa-a1ca-87c1f0b802b2.png)
+![0 3](https://user-images.githubusercontent.com/70992615/204507266-d26e3a32-1378-468d-a383-5ec5831de0c7.png)
 
 > <4비트 카운터 설계>
 
