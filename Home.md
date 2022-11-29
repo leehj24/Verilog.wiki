@@ -153,4 +153,21 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 ![2](https://user-images.githubusercontent.com/70992615/204465281-6ab3e333-623e-4adc-99ec-dc3f87860edd.png)
 ![3](https://user-images.githubusercontent.com/70992615/204465285-debc8712-2114-4a2f-9107-197ac3a032ae.png)
 
+### 7주차
 
+### 8주차
+< <부호있는 나눗셈>
+
+- 시뮬레이션
+![div](https://user-images.githubusercontent.com/70992615/204533587-5235f16e-2271-4ed0-b9f7-795bb95d245b.png)
+- 동작
+![div_Re](https://user-images.githubusercontent.com/70992615/204533637-f18b846f-21a5-4fae-b72f-41db41b4b447.png)
+
+< <부호없 나눗셈>
+
+- 시뮬레이션
+![sdiv](https://user-images.githubusercontent.com/70992615/204533824-886dcaf4-e296-468e-9a3f-ccebe572a36f.png)
+- 차이점 
+부호있는 나눗셈은 제수와 피제수의 부호를 기억하고 이 부호들이 다른 경우에는 몫을 음수화한다. 그리고 부
+호없는 나눗셈은 나눗셈에서는 다음 단계를 수행하기 전에 뺄셈한 결과의 부호를 알아야 하기 때문에 곱셈과 같
+이 많은 수의 덧셈기를 사용해 속도를 빠르게 할 수 없다
