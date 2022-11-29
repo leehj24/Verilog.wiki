@@ -181,12 +181,11 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 > <통합곱셈기 >
 - 동작
-unsigned [1011 × 1011]
 ![unsigned  1011 × 1011](https://user-images.githubusercontent.com/70992615/204537671-cdbc7239-434a-4a19-aab9-cd1b69ef0313.png)
+unsigned [1011 × 1011]
 
-signed [1011 × 1011}
 ![signed  1011 × 1011}](https://user-images.githubusercontent.com/70992615/204537749-f0616f1e-5c22-49b8-bc56-c5d0d605c458.png)
-
+signed [1011 × 1011}
 
 ### 8주차
 > <부호있는 나눗셈>
