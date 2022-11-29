@@ -161,6 +161,7 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 - 시뮬레이션
 ![div](https://user-images.githubusercontent.com/70992615/204533587-5235f16e-2271-4ed0-b9f7-795bb95d245b.png)
 - 동작
+
 ![div_Re](https://user-images.githubusercontent.com/70992615/204533637-f18b846f-21a5-4fae-b72f-41db41b4b447.png)
 
 > <부호없 나눗셈>
