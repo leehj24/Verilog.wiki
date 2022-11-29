@@ -167,16 +167,16 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 ![counter](https://user-images.githubusercontent.com/70992615/204537050-ae95469c-d9f1-4ba7-b1dd-4e823815e904.png)
 
 - 동작
-> 음수×음수 [1110 × 1010]
+음수×음수 [1110 × 1010]
 ![1110X1010](https://user-images.githubusercontent.com/70992615/204536640-181e8a53-0331-4c96-bc9a-e0cbb400d45b.png)
 
-> 음수×양수 [1110 × 0011]
+음수×양수 [1110 × 0011]
 ![1110X0011](https://user-images.githubusercontent.com/70992615/204536606-893f626f-214e-4bf4-8599-0593ee128091.png)
 
-> 양수×음수 [0110 × 1010]
+양수×음수 [0110 × 1010]
 ![0110X1010](https://user-images.githubusercontent.com/70992615/204536785-81a2c47f-2833-46fb-b518-ac5bd7ca9915.png)
 
-> 양수×양수 [0010 × 0011]
+양수×양수 [0010 × 0011]
 ![0010 × 0011](https://user-images.githubusercontent.com/70992615/204536862-9b16894c-877d-4682-9fa1-1cd4839af259.png)
 
 ### 8주차
