@@ -173,11 +173,11 @@ sum의 결과들이 각 지연시간에 맞춰 결과가 출력되게 됩니다.
 
 ![addsub](https://user-images.githubusercontent.com/70992615/204464789-a5b292a3-8079-4e66-b25e-f816f71fe86e.png)
 
-> <4비트 가감산기 설계 : 덧셈, 뺄셈 연산자를 사용한 구현>
+> <4비트 가감산기 설계 : 동작적 모델>
 
 ![addsub2](https://user-images.githubusercontent.com/70992615/204464847-229bfb5e-b2b4-4017-8463-b8526e8e8101.png)
 
-> <counter25>
+> <클록 주파수 분주기 설계: counter25>
 
 ![4](https://user-images.githubusercontent.com/70992615/204465270-e2ecbfed-6bde-407a-a8a3-89d2bae5ac89.png)
 ![1](https://user-images.githubusercontent.com/70992615/204465277-b021e396-b137-45c6-8d68-2f40481f6742.png)
